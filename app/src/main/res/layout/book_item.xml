@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:padding="10dp"
+    android:background="#00000000">
+
+    <TextView
+        android:id="@+id/itemTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:textSize="16sp"
+        android:maxLines="2"
+        android:ellipsize="end"
+        android:textColor="@color/shelf_text" />
+
+    <Button
+        android:id="@+id/itemFav"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="☆"
+        android:textSize="18sp"
+        android:minWidth="44dp"
+        android:background="@android:color/transparent"
+        android:textColor="#FFD600" />
+
+    <Button
+        android:id="@+id/itemDel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🗑"
+        android:textSize="16sp"
+        android:minWidth="44dp"
+        android:background="@android:color/transparent"
+        android:textColor="#D93025" />
+</LinearLayout>
