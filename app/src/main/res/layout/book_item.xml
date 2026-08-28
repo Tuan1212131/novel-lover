@@ -5,7 +5,8 @@
     android:orientation="horizontal"
     android:gravity="center_vertical"
     android:padding="10dp"
-    android:background="#00000000">
+    android:background="#00000000"
+    android:descendantFocusability="blocksDescendants">
 
     <TextView
         android:id="@+id/itemTitle"
@@ -25,7 +26,9 @@
         android:textSize="18sp"
         android:minWidth="44dp"
         android:background="@android:color/transparent"
-        android:textColor="#FFD600" />
+        android:textColor="#FFD600"
+        android:focusable="false"
+        android:focusableInTouchMode="false" />
 
     <Button
         android:id="@+id/itemDel"
@@ -35,5 +38,7 @@
         android:textSize="16sp"
         android:minWidth="44dp"
         android:background="@android:color/transparent"
-        android:textColor="#D93025" />
+        android:textColor="#D93025"
+        android:focusable="false"
+        android:focusableInTouchMode="false" />
 </LinearLayout>

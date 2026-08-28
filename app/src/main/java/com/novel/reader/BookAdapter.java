@@ -54,6 +54,11 @@ public class BookAdapter extends BaseAdapter {
         h.title.setText(novel.title);
         h.title.setTextColor(textColor);
         h.favBtn.setText(novel.favorite ? "⭐" : "☆");
+        // 关键: 让按钮不抢焦点, 否则 ListView 整行点击失效
+        h.favBtn.setFocusable(false);
+        h.favBtn.setFocusableInTouchMode(false);
+        h.delBtn.setFocusable(false);
+        h.delBtn.setFocusableInTouchMode(false);
         h.favBtn.setOnClickListener(v -> {
             if (listener != null) listener.onFavoriteToggle(novel, position);
         });
